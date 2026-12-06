@@ -34,6 +34,8 @@ Sources: the diff of fork PR Thitic9203/ols-qa#127 at `3b0a983` ("#127") and its
 
 - **R10** — `tf.sh <file.js> [tab-url-substring]` ต้องรัน JS ในแท็บ Chrome แรกที่ URL มี substring (default
   `taskfolio`) ผ่าน `osascript -l JavaScript` แล้วพิมพ์ผล; ไม่มีไฟล์ = พิมพ์ usage และ exit 2; ไม่เจอแท็บ = พิมพ์ `NO TASKFOLIO TAB`.
+  เมื่อตั้ง `TF_CMUX=1` (ปิดเป็นค่าเริ่มต้น) และไม่เจอแท็บ Chrome ให้ลอง cmux browser surface ที่ชื่อหรือ URL มี substring;
+  exit code = ของคำสั่งที่รันจริง.
 - **R11** — `vpn_check.sh` ต้องพิมพ์ `VPN_ON` (พร้อมรายละเอียด) เมื่อ `scutil --nc list` มีบรรทัด `* (Connected)` หรือ
   `utun` มี `inet 10.` และพิมพ์ `VPN_OFF` เมื่อไม่ใช่.
 
