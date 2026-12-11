@@ -17,8 +17,8 @@
    "routed": null
   },
   "retest-bug-workflow": {
-   "direct": 17450,
-   "routed": 23565
+   "direct": 21993,
+   "routed": 28108
   },
   "review-result-workflow": {
    "direct": 10726,
@@ -49,8 +49,8 @@
    "routed": 13356
   },
   "testing-ticket-workflow": {
-   "direct": 15993,
-   "routed": 22647
+   "direct": 20536,
+   "routed": 27190
   }
  },
  "always_on": {

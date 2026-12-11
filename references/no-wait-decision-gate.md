@@ -18,6 +18,14 @@ BLOCKED that survives all 20 layers), written with its sources — never with "w
 Fail-closed: if any layer is skipped, the case is not written as BLOCKED, EVIDENCE_PENDING or
 "needs decision". Record each layer's result (checked · source · finding) in the run's decision log.
 
+## Contents
+
+- [A. Read every source before calling it unclear (layers 1–7)](#a-read-every-source-before-calling-it-unclear-layers-17)
+- [B. Resolve, don't relay (layers 8–12)](#b-resolve-dont-relay-layers-812)
+- [C. Create, don't wait (layers 13–16)](#c-create-dont-wait-layers-1316)
+- [D. The only BLOCKED that survives (layers 17–18)](#d-the-only-blocked-that-survives-layers-1718)
+- [E. Act, don't hold (layers 19–20)](#e-act-dont-hold-layers-1920)
+
 ## A. Read every source before calling it unclear (layers 1–7)
 
 1. **Ticket, fresh.** Re-fetch the ticket description, every AC/EC row and **every** comment right
