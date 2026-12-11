@@ -76,9 +76,8 @@ Fail-closed: if any layer is skipped, the case is not written as BLOCKED, EVIDEN
 16. **Tooling limits are not product verdicts.** A recorder, viewport or harness limit gets a working
     alternative (stills + measurements, another capture path) and a note — never a BLOCKED row.
 
-See also, optional and only when one applies — ways to do layers 13–16 for a case that looks untestable
-(device step, account search, in-test data, hidden responsive controls, broken runs):
-[untestable-case-paths.md](untestable-case-paths.md).
+Ways to do layers 13–16 for a case that looks untestable (device step, account search, in-test data,
+hidden responsive controls, broken runs): [untestable-case-paths.md](untestable-case-paths.md), only when one applies.
 
 ## D. The only BLOCKED that survives (layers 17–18)
 

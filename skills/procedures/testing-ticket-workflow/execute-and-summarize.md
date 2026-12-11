@@ -158,8 +158,8 @@ What is specific to testing a ticket:
 - **BLOCKED is not an escape.** A BLOCKED scenario still records the sweep up to the boundary that
   blocked it and names the access or person needed to continue.
 - **Only when a case looks untestable** (skipped, no data, no account, a device or scan step, a hidden
-  responsive control, a broken run), see also [untestable-case-paths.md](../../../references/untestable-case-paths.md)
-  (optional): it classifies the cause and gives the honest way to test it before any BLOCKED.
+  responsive control, a broken run), follow [untestable-case-paths.md](../../../references/untestable-case-paths.md)
+  to classify its cause and find the honest way to test it before any BLOCKED.
 
 ### E3 — Challenge the non-PASS + queue it for the user (mandatory for every non-PASSED scenario)
 
